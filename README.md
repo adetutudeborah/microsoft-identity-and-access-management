@@ -415,4 +415,5 @@ Screenshots and scripts are provided to demonstrate actual lab activities where 
 ---
 
 **Author:** Adetutu Oluwasanmi
+
 **Focus Areas:** Identity and Access Management | Microsoft Entra ID | Active Directory | Identity Security | PowerShell Automation
