@@ -377,6 +377,10 @@ identity-access-management-microsoft-entra-id/
 │   ├── joiner/
 │   ├── mover/
 │   └── leaver/
+├── authentication/
+│   ├── mfa/
+│   ├── self-service-password-reset/
+│
 ```
 
 *Still in Progress*
