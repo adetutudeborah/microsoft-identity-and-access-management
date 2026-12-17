@@ -276,6 +276,7 @@ The repository is organized into capability-based projects. Each project address
 | 03 | [Identity Lifecycle](./03-identity-lifecycle/) | Implement Joiner, Mover, and Leaver processes. |
 | 04 | [Authentication](./04-authentication/)  | Configure and test authentication methods and Multi-Factor Authentication. |
 | 05 | [Conditional Access](./05-conditional-access/) | Implement policies to control access to cloud applications. |
+| 07 | [Access Control](./06-access-control/) | Implement role-based permissions and least-privilege access. |
 
 
 *Project implementation status will be updated as each lab is completed and validated.*
@@ -388,6 +389,10 @@ identity-access-management-microsoft-entra-id/
 │   ├── risk-based-access/
 │   ├── location-based-access/
 │   └── device-based-access/
+│
+├── access-control/
+│   └── role-based-access-control/
+│
 ```
 
 *Still in Progress*
