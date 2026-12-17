@@ -79,14 +79,18 @@ I created a Conditional Access policy to enforce multifactor authentication when
 ### Implementation
 
 1. Navigated to **Entra ID → Security → Conditional Access**.
-2. Created a new policy named **Require MFA for cloud applications**.
-3. Configured the user assignment to include **All users**.
+2. Created a new policy named **Require MFA for Members of the IT Department (GG-IT) for Cloud Applications**.
+3. Configured the user assignment:
+   - Include: Select users and groups.
+   - Select: `GG-IT
 4. Configured the cloud application assignment to include **All cloud apps**.
 5. Under **Access controls → Grant**, selected **Require multifactor authentication**.
 6. Initially configured the policy in **Report-only** mode to evaluate its impact without enforcing MFA.
 7. Reviewed the sign-in activity to verify that the policy matched the intended sign-in attempts.
 8. Changed the policy state to **Enabled** after testing.
 9. Performed another sign-in test using an employee account to verify that MFA was successfully enforced.
+
+![Authentication](./screenshots/09.JPG)
 
 **Result:** Conditional Access now requires employees to complete multifactor authentication before accessing cloud applications covered by the policy.
 
