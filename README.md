@@ -274,6 +274,8 @@ The repository is organized into capability-based projects. Each project address
 | 01 | [Environment Setup](./01-environment-setup/) | Establish the Microsoft Entra ID and on-premises lab environment. |
 | 02 | [Hybrid Identity](./02-hybrid-identity/)| Synchronize on-premises Active Directory with Microsoft Entra ID using Entra Connect Sync. |
 | 03 | [Identity Lifecycle](./03-identity-lifecycle/) | Implement Joiner, Mover, and Leaver processes. |
+| 04 | [Authentication](./04-authentication/)  | Configure and test authentication methods and Multi-Factor Authentication. |
+| 05 | [Conditional Access](./05-conditional-access/) | Implement policies to control access to cloud applications. |
 
 
 *Project implementation status will be updated as each lab is completed and validated.*
@@ -381,6 +383,11 @@ identity-access-management-microsoft-entra-id/
 │   ├── mfa/
 │   ├── self-service-password-reset/
 │
+├── conditional-access/
+│   ├── baseline-policies/
+│   ├── risk-based-access/
+│   ├── location-based-access/
+│   └── device-based-access/
 ```
 
 *Still in Progress*
