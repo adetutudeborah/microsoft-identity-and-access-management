@@ -337,9 +337,6 @@ Get-ADUser -Filter * `
     -Properties Department,Title,UserPrincipalName |
 Select-Object Name,SamAccountName,Department,Title,UserPrincipalName
 ```
-
- ![Hybrid Identity](./screenshots/04.JPG)
-
 ---
 
 ## Business Scenario
@@ -613,7 +610,7 @@ This configuration prepared the server to establish secure TLS 1.2 connections w
 
 ### Create a Microsoft Entra ID User and Assign the Hybrid Identity Administrator Role
 
-I created a dedicated user account, `deborah.oladunjoye@xxxxxxx.onmicrosoft.com`, in my Microsoft Entra ID tenant to support the Microsoft Entra Cloud Sync configuration.
+I created a dedicated user account in my Microsoft Entra ID tenant to support the Microsoft Entra Cloud Sync configuration.
 
 After creating the user account, I assigned the **Hybrid Identity Administrator** role to the user to provide the necessary administrative permissions for managing hybrid identity services and configuring Microsoft Entra Cloud Sync.
 
