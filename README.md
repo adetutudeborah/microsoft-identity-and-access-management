@@ -276,7 +276,9 @@ The repository is organized into capability-based projects. Each project address
 | 03 | [Identity Lifecycle](./03-identity-lifecycle/) | Implement Joiner, Mover, and Leaver processes. |
 | 04 | [Authentication](./04-authentication/)  | Configure and test authentication methods and Multi-Factor Authentication. |
 | 05 | [Conditional Access](./05-conditional-access/) | Implement policies to control access to cloud applications. |
-| 07 | [Access Control](./06-access-control/) | Implement role-based permissions and least-privilege access. |
+| 06 | [Access Control](./06-access-control/) | Implement role-based permissions and least-privilege access. |
+| 08 | [Privileged Access Management](./07-privileged-access-management/)| Manage administrative privileges using PIM and related security controls. |
+| 09 | [Single Sign-On](./08-single-sign-on/) | Configure SAML and OpenID Connect authentication for applications. 
 
 
 *Project implementation status will be updated as each lab is completed and validated.*
@@ -393,6 +395,12 @@ identity-access-management-microsoft-entra-id/
 ├── access-control/
 │   └── role-based-access-control/
 │
+├── privileged-access-management/
+│   ├── privileged-identity-management/
+│
+├── single-sign-on/
+│   ├── saml-sso/
+│   └── oidc-sso/
 ```
 
 *Still in Progress*
