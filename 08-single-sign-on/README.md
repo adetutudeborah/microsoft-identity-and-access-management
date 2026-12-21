@@ -145,3 +145,102 @@ I tested the SAML Single Sign-On configuration to verify that the assigned test 
 
 **Result:** The assigned test user successfully authenticated through Microsoft Entra ID and accessed the SAML Toolkit application using SAML-based Single Sign-On (SSO).
 
+
+## Phase 2: Configure OpenID Connect Single Sign-On
+
+### Business Scenario
+
+Adetutu Technologies also wanted to demonstrate modern application authentication using OpenID Connect. An application registration was created in Microsoft Entra ID, and an OIDC sign-in configuration was established. The `jwt.ms` website was used to inspect the ID token returned during the demonstration.
+
+## Step 1: Register an Application
+
+I registered a new application in Microsoft Entra ID to demonstrate OpenID Connect (OIDC) authentication and token issuance.
+
+1. Signed in to the Microsoft Entra admin center at https://entra.microsoft.com.
+2. Navigated to **Entra ID → App registrations → All applications**.
+3. Selected **New registration**.
+4. Entered the application name **Adetutu Technologies OIDC Test Application**.
+5. Selected **Accounts in this organizational directory only (Single tenant)** under Supported account types.
+6. Selected **Register** to complete the application registration.
+
+![SSO](./screenshots/16.JPG)
+![SSO](./screenshots/17.JPG)
+![SSO](./screenshots/18.JPG)
+
+## Step 2: Record Application Details
+
+I retrieved and recorded the application registration details required to configure and test the OIDC authentication flow.
+
+1. Opened the application's **Overview** page.
+2. Retrieved the **Application (client) ID**.
+3. Retrieved the **Directory (tenant) ID**.
+4. Recorded both values for use during the OIDC configuration and testing process.
+
+![SSO](./screenshots/18b.JPG)
+
+## Step 3: Configure the Redirect URI
+
+I configured the application's redirect URI to allow Microsoft Entra ID to redirect users to the JWT.ms website after successful authentication.
+
+1. Navigated to **Manage → Authentication**.
+2. Selected **Add a platform**.
+3. Selected **Single-page application**.
+4. Added `https://jwt.ms` as the Redirect URI.
+5. Selected **Configure**.
+6. Verified that the redirect URI appeared under the application's authentication settings.
+
+![SSO](./screenshots/19.JPG)
+![SSO](./screenshots/20.JPG)
+
+## Step 4: Enable ID Token Issuance for the Demonstration
+
+I enabled ID token issuance in the application's authentication settings to support the simplified OIDC token inspection demonstration.
+
+1. Opened the application's **Authentication** settings.
+2. Located the **Implicit grant and hybrid flows** section.
+3. Enabled **ID tokens (used for implicit and hybrid flows)**.
+4. Saved the configuration.
+
+![SSO](./screenshots/21.JPG)
+
+**Note:** Implicit flow was enabled only for this simplified demonstration. Authorization code flow with PKCE is recommended for production applications.
+
+## Step 5: Configure User Access
+
+I configured user access to the registered application to ensure that only authorised users could access the application during the OIDC authentication test.
+
+1. Navigated to **Entra ID → Enterprise apps → All applications**.
+2. Located and opened the enterprise application associated with the app registration.
+3. Navigated to **Manage → Properties**.
+4. Set **Assignment required?** to Yes where access restriction was required.
+5. Saved the changes.
+6. Navigated to **Manage → Users and groups**.
+7. Selected **Add user/group**.
+8. Selected the test user from the Microsoft Entra directory.
+9. Selected **Assign** to complete the assignment.
+
+![SSO](./screenshots/22.JPG)
+![SSO](./screenshots/23.JPG)
+![SSO](./screenshots/24.JPG)
+
+## Step 6: Test the OIDC Sign-In Flow
+
+I tested the OIDC authentication flow using the Microsoft Entra authorisation endpoint and JWT.ms to verify that the registered application could authenticate a test user and issue an ID token.
+
+1. Prepared the Microsoft Entra authorisation URL using the actual Directory (tenant) ID and Application (client) ID.
+2. Configured the authorisation request with the required parameters, including `response_type=id_token`, the registered redirect URI, the `openid profile` scopes, and a nonce.
+3. Opened the completed authorisation URL in a web browser.
+4. Signed in using the assigned Microsoft Entra test account.
+5. Completed any additional authentication prompts presented by Microsoft Entra ID.
+6. Verified that the browser redirected to `https://jwt.ms`.
+7. Reviewed the decoded ID token displayed on the JWT.ms website.
+
+![SSO](./screenshots/25.JPG)
+
+![SSO](./screenshots/26.JPG)
+
+> **Note:** After completing authentication, Microsoft Entra ID successfully redirected the browser to `https://jwt.ms` with an ID token in the URL. However, the website returned an **HTTP 403 – This web app is stopped** error, preventing the token from being displayed and decoded on the page. The ID token was present in the browser URL, indicating that Microsoft Entra ID returned an authentication response. Therefore, the issue was with the destination website (`jwt.ms`), not necessarily the OIDC authentication process. The returned ID token should be decoded and its claims inspected using an alternative method if further verification is required.
+
+
+
+
