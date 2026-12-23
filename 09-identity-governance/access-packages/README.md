@@ -172,7 +172,7 @@ I tested the access package by signing in as Daniel James and submitting a reque
 9. Submitted the access request.
 
 ![Identity Governance](./screenshots/14.JPG)
-![Identity Governance](./screenshots/15.JPG)
+![Identity Governance](./screenshots/15.jpeg)
 
 ## Step 12: Complete the Approval Process
 
@@ -190,7 +190,7 @@ I tested the approval workflow by signing in as Mia Ward, the Finance Project Ma
 ![Identity Governance](./screenshots/16.JPG)
 ![Identity Governance](./screenshots/17.JPG)
 ![Identity Governance](./screenshots/18.JPG)
-![Identity Governance](./screenshots/19.JPG)
+![Identity Governance](./screenshots/19.jpeg)
 
 ## Step 13: Validate the Access Assignment
 
