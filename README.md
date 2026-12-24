@@ -279,9 +279,9 @@ The repository is organized into capability-based projects. Each project address
 | 06 | [Access Control](./06-access-control/) | Implement role-based permissions and least-privilege access. |
 | 08 | [Privileged Access Management](./07-privileged-access-management/)| Manage administrative privileges using PIM and related security controls. |
 | 09 | [Single Sign-On](./08-single-sign-on/) | Configure SAML and OpenID Connect authentication for applications. 
+| 09 | [Identity Governance](./09-identity-governance/) | Implement Access Packages, Access Reviews, and entitlement management. 
 
-
-*Project implementation status will be updated as each lab is completed and validated.*
+*Project implementation status will be updated as each lab is completed.*
 
 ---
 
@@ -382,9 +382,10 @@ identity-access-management-microsoft-entra-id/
 │   ├── joiner/
 │   ├── mover/
 │   └── leaver/
+│
 ├── authentication/
 │   ├── mfa/
-│   ├── self-service-password-reset/
+│   └── self-service-password-reset/
 │
 ├── conditional-access/
 │   ├── baseline-policies/
@@ -396,11 +397,16 @@ identity-access-management-microsoft-entra-id/
 │   └── role-based-access-control/
 │
 ├── privileged-access-management/
-│   ├── privileged-identity-management/
+│   └── privileged-identity-management/
 │
 ├── single-sign-on/
 │   ├── saml-sso/
 │   └── oidc-sso/
+│
+├── identity-governance/
+│   ├── entitlement-management-access-packages/
+│   └── access-reviews/
+│
 ```
 
 *Still in Progress*
