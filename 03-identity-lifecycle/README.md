@@ -304,8 +304,6 @@ Get-ADPrincipalGroupMembership -Identity "noah.williams" |
     Select-Object Name
 ```
 
----
-
 ## Disable the Employee's Active Directory Account
 
 After confirming the employee's account and receiving the approved offboarding instruction from HR, I proceeded to disable the Active Directory account.
@@ -328,7 +326,6 @@ This action prevented the employee from using the disabled Active Directory acco
 
 > **Note:** The employee's account was disabled instead of permanently deleted to prevent further access while preserving the employee's identity, audit history and associated organisational resources. This also allows IT to transfer data ownership, complete compliance checks and retain necessary records before permanent deletion in accordance with company policy.
 
----
 
 ## Remove the Employee from Departmental Security Groups
 
@@ -359,8 +356,6 @@ Get-ADPrincipalGroupMembership -Identity "noah.williams" |
     Select-Object Name
 ```
 
----
-
 ## Move the Disabled Account to the Disabled-Users OU
 
 After disabling the account and reviewing its group memberships, I moved Noah Williams's account from the active Users OU to the Disabled-Users OU.
@@ -385,8 +380,6 @@ This allowed me to confirm that the account was disabled and stored in the appro
 
 ![Identity Lifecycle](./screenshots/01.JPG)
 
----
-
 ## Validate the Leaver Account in Microsoft Entra ID
 
 After completing the on-premises Active Directory changes, I allowed Microsoft Entra Cloud Sync to process the changes.
@@ -405,13 +398,13 @@ It showed that the employees account has been disabled.
 
 ![Identity Lifecycle](./screenshots/02.JPG)
 
-### Revoke Microsoft Entra Sessions
+## Revoke Microsoft Entra Sessions
 
 I logged in to the Microsoft Entra admin center using an administrator account with the required permissions. I navigated to the employee's account and revoked their sign-in sessions to prevent continued access to cloud resources.
 
 ![Identity Lifecycle](./screenshots/03.JPG)
 
-### Review and Remove Licences 
+## Review and Remove Licences 
 
 I reviewed the employee's assigned Microsoft Entra licences and cloud application access. I checked which licences needed to be removed or reassigned according to the organisation's offboarding procedures.
 
