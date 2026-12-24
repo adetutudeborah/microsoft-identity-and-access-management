@@ -165,7 +165,6 @@ I registered a new application in Microsoft Entra ID to demonstrate OpenID Conne
 
 ![SSO](./screenshots/16.JPG)
 ![SSO](./screenshots/17.JPG)
-![SSO](./screenshots/18.JPG)
 
 ## Step 2: Record Application Details
 
@@ -176,7 +175,7 @@ I retrieved and recorded the application registration details required to config
 3. Retrieved the **Directory (tenant) ID**.
 4. Recorded both values for use during the OIDC configuration and testing process.
 
-![SSO](./screenshots/18b.JPG)
+![SSO](./screenshots/18.JPG)
 
 ## Step 3: Configure the Redirect URI
 
